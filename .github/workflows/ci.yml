@@ -59,7 +59,7 @@ jobs:
             target/dylint/libraries/
           key: ${{ runner.os }}-cargo-${{ hashFiles('**/Cargo.lock') }}
 
-      - uses: taiki-e/install-action@v2.90.12
+      - uses: taiki-e/install-action@v2.91.0
         with:
           tool: cargo-dylint, dylint-link
 
